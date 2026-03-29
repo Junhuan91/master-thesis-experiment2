@@ -1,0 +1,34 @@
+# 忽略所有文件夹（只保留当前目录下的文件）
+*/
+
+# 但保留当前目录下的 .py 和 .csv 文件
+!*.py
+!*.csv
+!requirements.txt
+
+# Python 缓存（即使有也忽略）
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# wandb 等结果目录（在上面 */ 已经挡住了，这里只是强调）
+wandb/
+checkpoints*/
+llama2_qlora_final/
+roberta_experiment/
+roberta_v1_mlp/
+roberta_v1_mlp_balanced/
+roberta_v1_mlp_macroF1_ckpt/
+roberta_v1_output/
+torch/
+np/
+pd/
+nfs/
+eda_outputs*/
+exp2_QA_outputs/
+binary_outputs*/
+preprocessed_audio/
+lora_outputs/
+try_methods/
+audio_processed1.py  # 这是文件，不是目录，如需忽略可以单独写
